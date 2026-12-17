@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeetingTap site preview</title>
+<meta name="claude:search" content="A preview of a small consulting company website with a deep navy and royal blue theme. Visitors read about IT and cybersecurity consulting services, the founder's short bio and credentials, and how to get in touch by phone or email. It resembles a one-page professional services or federal consulting firm site.">
+<meta name="description" content="MEETINGTAP, LLC provides IT and cybersecurity consulting services for cleared and non-cleared work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1f4b;--deep:#071534;--blue:#1f5eff;--bg:light-dark(#ffffff,#0a1530);--panel:light-dark(#f3f5f9,#10204a);--ink:light-dark(#0e1a33,#eef2fb);--muted:light-dark(#4a5670,#b3bfdb);--line:light-dark(#dbe1ec,#24356a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid #8fb0ff;outline-offset:3px}
+.primary{background:var(--blue);color:#fff}.primary:hover{background:#1749d1}
+.ghost{border-color:rgba(255,255,255,.5);color:#fff}.ghost:hover{border-color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo{font:800 22px "Red Hat Display",sans-serif;text-decoration:none;margin-right:auto}
+.logo span{color:#7fa2ff}
+nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500;color:#dfe7ff}
+nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav .btn{min-height:42px;padding:0 16px;color:#fff}
+.phone{color:#b9c8f0;font-size:15px;text-decoration:none}
+@media(max-width:760px){.phone{display:none}header .wrap{padding-block:8px}nav a{padding:8px}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Meeting<span>Tap</span></a>
+    <a class="phone" href="tel:+12028416967">202-841-6967</a>
+    <nav aria-label="Main">
+      <a href="#capabilities">Capabilities</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn primary" href="#contact">Meet with us</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--navy),var(--deep));color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:end}
+.hero .copy{padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;margin-bottom:20px}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#c9d6f7;max-width:36em;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.portrait{position:relative;align-self:end}
+.portrait::before{content:"";position:absolute;inset:10% 0 0 0;background:var(--blue);border-radius:16px 16px 0 0;transform:translate(14px,0);opacity:.9}
+.portrait{padding-right:14px}
+.portrait img{position:relative;border-radius:16px 16px 0 0;width:100%;height:auto;aspect-ratio:900/984;object-fit:cover;object-position:center top}
+.hero .tag{margin:22px 0 0;font-size:15px;color:#9fb3e6}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .copy{padding-bottom:0}.portrait{max-width:340px;margin:0 auto}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1>IT and cybersecurity consulting for government and business</h1>
+      <p>MEETINGTAP, LLC helps government agencies and businesses manage cybersecurity risk and build the secure tools, capabilities and services their missions depend on.</p>
+      <div class="cta">
+        <a class="btn primary" href="#capabilities">Our capabilities</a>
+        <a class="btn ghost" href="#contact">Meet with us</a>
+      </div>
+      <p class="tag">Supporting cleared and non-cleared work.</p>
+    </div>
+    <div class="portrait">
+      <img src="chris-lauck.jpg" alt="Chris Lauck, founder of MEETINGTAP, LLC, in a charcoal blazer against a white brick wall" width="900" height="984">
+    </div>
+  </div>
+</section>
+
+<style>
+.caps .intro{max-width:44em;color:var(--muted);margin:14px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 40px}
+.cap svg{width:40px;height:40px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.cap h3{font-size:21px;font-weight:700;margin-bottom:8px}
+.cap p{margin:0;color:var(--muted)}
+.note{margin-top:44px;padding:20px 24px;background:var(--panel);border-radius:10px;font-weight:600}
+</style>
+<section class="band caps" id="capabilities">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="intro">We work with agencies, prime contractors and businesses as a consultant or subcontractor, bringing hands-on security and program experience to each engagement.</p>
+    <div class="grid" id="capGrid"></div>
+    <p class="note">MEETINGTAP, LLC provides IT and cybersecurity consulting services for cleared and non-cleared work.</p>
+  </div>
+</section>
+
+<style>
+.about{background:var(--panel)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about img{border-radius:12px;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.about .name{font:700 22px "Red Hat Display",sans-serif;margin:18px 0 2px}
+.about .role{color:var(--muted);margin:0}
+.about .bio p{margin:0 0 16px;max-width:42em}
+.about h2{margin-bottom:22px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.creds li{background:var(--navy);color:#fff;border-radius:999px;padding:7px 16px;font-size:15px;font-weight:600}
+.li{display:inline-block;margin-top:14px;font-weight:600;color:var(--blue)}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}.about .side{max-width:260px}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div class="side">
+      <img src="chris-lauck-headshot.jpg" alt="Headshot of Chris Lauck" width="400" height="400">
+      <p class="name">Christopher R. Lauck</p>
+      <p class="role">Founder and Owner</p>
+    </div>
+    <div class="bio">
+      <h2>About the founder</h2>
+      <p>Chris Lauck started MEETINGTAP, LLC on a simple belief: good work is built on trust, plain talk and relationships that outlast any single project.</p>
+      <p>He has spent more than 20 years in IT and cybersecurity, from running network cable to classrooms at a school district to leading security programs at Google's Mandiant and across the defense contracting world, with a handful of federal agencies along the way. Today he helps organizations manage risk and build secure tools they can count on.</p>
+      <p>Chris holds the CISSP and PMP certifications and a master's degree in Information Assurance and Security. Outside client work, he enjoys creative projects, from 3D environments to new app ideas.</p>
+      <ul class="creds" id="creds"></ul>
+      <a class="li" href="https://www.linkedin.com/in/christopher-lauck-866a7b14/">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.contact p{color:#c9d6f7;margin:16px 0 0;max-width:32em}
+.ways{display:grid;gap:14px}
+.way{display:block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:18px 22px;text-decoration:none}
+.way:hover{border-color:#7fa2ff}
+.way small{display:block;color:#9fb3e6;font-size:14px}
+.way strong{font:700 clamp(20px,2.4vw,26px) "Red Hat Display",sans-serif}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have an opportunity to discuss?</h2>
+      <p>Reach out to talk about consulting, subcontracting or teaming. We reply within two business days. Online booking is coming soon.</p>
+    </div>
+    <div class="ways">
+      <a class="way" href="tel:+12028416967"><small>Call</small><strong>202-841-6967</strong></a>
+      <a class="way" href="mailto:support@meetingtap.com?subject=Meeting%20request"><small>Email</small><strong>support@meetingtap.com</strong></a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#9fb3e6;font-size:15px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> MEETINGTAP, LLC · Virginia</span>
+    <span><a href="tel:+12028416967">202-841-6967</a> · <a href="mailto:support@meetingtap.com">support@meetingtap.com</a></span>
+    <span>Privacy · Terms</span>
+  </div>
+</footer>
+
+<script>
+{
+  const icon = {
+    shield:'<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+    talk:'<path d="M3 5h11v8H8l-3 3v-3H3z"/><path d="M14 9h7v8h-2v3l-3-3h-5v-3"/>',
+    target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',
+    cloud:'<path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 18z"/><path d="M12 11v5M10 13.5h4"/>',
+    flag:'<path d="M4 21V4h12l-2 4 2 4H4"/>',
+    link:'<path d="M9 15l6-6"/><path d="M10 6l1.5-1.5a4 4 0 0 1 5.7 5.7L15.7 12M14 18l-1.5 1.5a4 4 0 0 1-5.7-5.7L8.3 12"/>'
+  };
+  const caps = [
+    ['shield','Cybersecurity risk management and compliance','Risk Management Framework accreditation, Authorization to Operate packages, system security plans and continuous monitoring.'],
+    ['talk','Cybersecurity Second Take','A fresh, independent look at how your security team works together. We find where communication and trust break down between people and teams, and show leaders why the department isn\'t running as it should and how to fix it.'],
+    ['target','Security validation and incident readiness','Testing whether security controls stop realistic attacks, plus incident response plans and tabletop exercises for leadership.'],
+    ['cloud','Secure cloud and AI solutions','Building tools, capabilities and services on cloud platforms with security designed in from the start.'],
+    ['flag','Program and project leadership','PMP-led delivery that keeps technical teams, stakeholders and schedules aligned.'],
+    ['link','Government contracting and teaming','Partnering with prime contractors and businesses on federal opportunities as a consultant or subcontractor.']
+  ];
+  document.getElementById('capGrid').innerHTML = caps.map(([i,t,d]) =>
+    `<div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+  const creds = ['CISSP','PMP','CEH','ITIL v4','Google Cloud Associate Cloud Engineer','M.S. Information Assurance and Security'];
+  document.getElementById('creds').innerHTML = creds.map(c => `<li>${c}</li>`).join('');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
